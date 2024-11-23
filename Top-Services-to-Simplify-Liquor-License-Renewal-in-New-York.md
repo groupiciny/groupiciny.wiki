@@ -28,23 +28,23 @@ NY liquor laws keep evolving, and if one is not prudent enough, it will be untra
 
 **Top Streams for Renewal Service**
 
-1. _**Legal Assistance Services**_
+_**1. Legal Assistance Services**_
 
 Get NY liquor license experts who will walk you through the legalizing procedure know what to do and get the documents right.
 
-2. _**License Management Software**_
+_**2. License Management Software**_
 
 It monitors and follows up on the dates of expiration for licenses and will remind you and give lists of renewal steps.
 
-3. _**Consultant Professional License**_
+_**3. Consultant Professional License**_
 
 Offer comprehensive service: from compilation to submission of your application on time.
 
-4. _**Online Renewal Sites**_
+_**4. Online Renewal Sites**_
 
 New York also has an online site for the renewal of liquor licenses; hence, it has become easy for astute business owners to take advantage of these services.
 
-5. _**Compliance Check Services**_
+_**5. Compliance Check Services**_
 
 These services evaluate your business operations to ensure you are current when renewing.
 
