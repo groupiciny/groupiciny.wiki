@@ -18,7 +18,7 @@ Additionally useful in combating dishonest behavior like car theft and illicit r
 
 **Public Service Revenue Generation**
 
-Services for [Register and Title a Vehicle in NY](https://www.groupici.com/) greatly help government income. Infrastructure projects, road maintenance, and traffic control systems are funded in part by the fees paid for car registration, license plates, road taxes, and other related costs. Better road conditions, enhanced transportation systems, and effective public services guaranteed by this financial contribution finally help all users of the road.
+Services for [**Register and Title a Vehicle in NY**](https://www.groupici.com/) greatly help government income. Infrastructure projects, road maintenance, and traffic control systems are funded in part by the fees paid for car registration, license plates, road taxes, and other related costs. Better road conditions, enhanced transportation systems, and effective public services guaranteed by this financial contribution finally help all users of the road.
 
 **Accidental Claims for Insurance**
 
