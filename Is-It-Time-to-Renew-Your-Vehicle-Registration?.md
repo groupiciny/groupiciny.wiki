@@ -1,4 +1,4 @@
-Upholding your vehicle registration is critical for a stress-free driving experience. The availability of online renewal options has made it easier to avoid holding yourself back from moving forward. Compliance must be maintained, and renewals done on time will keep fines at bay and make for confident cruising. Do not procrastinate. It is better to take control today and have no constraints on your driving. The renewal is short and easy—and uncomplicated to keep your vehicle registration for your entire hassle-free ride.
+**_Upholding your vehicle registration is critical for a stress-free driving experience. The availability of online renewal options has made it easier to avoid holding yourself back from moving forward. Compliance must be maintained, and renewals done on time will keep fines at bay and make for confident cruising. Do not procrastinate. It is better to take control today and have no constraints on your driving. The renewal is short and easy—and uncomplicated to keep your vehicle registration for your entire hassle-free ride._**
 
 ![image](https://github.com/user-attachments/assets/b50c4e4d-06d1-4295-a5b8-8e54d20b538e)
 
